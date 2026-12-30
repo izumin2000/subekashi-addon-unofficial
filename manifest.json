@@ -17,15 +17,6 @@
   "content_scripts": [
     {
       "matches": [
-        "https://lyrics.imicomweb.com/*"
-      ],
-      "js": [
-        "src/config.js",
-        "src/subekashi-page.js"
-      ]
-    },
-    {
-      "matches": [
         "https://www.youtube.com/*"
       ],
       "js": [
@@ -37,14 +28,6 @@
     }
   ],
   "web_accessible_resources": [
-    {
-      "resources": [
-        "src/pageInject.js"
-      ],
-      "matches": [
-        "https://lyrics.imicomweb.com/*"
-      ]
-    },
     {
       "resources": [
         "src/menu.html",
